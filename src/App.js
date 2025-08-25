@@ -27,8 +27,6 @@ function App() {
 
     setLastOp(op);      // 💾 Save the last operation
   };
-
-  // 🔑 Handle Enter key to trigger the last operation
   const handleKeyDown = (e) => {
     if (e.key === 'Enter' && lastOp) {
       handleOperation(lastOp);
